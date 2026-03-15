@@ -8,7 +8,7 @@ const app = express();
 app.use(cors());
 
 const server = app.listen(process.env.PORT || 3000, () => {
-  console.log('SecurePrint signalling server running on port', process.env.PORT || 3000);
+  console.log('Patrona signalling server running on port', process.env.PORT || 3000);
 });
 
 const peerServer = ExpressPeerServer(server, {
