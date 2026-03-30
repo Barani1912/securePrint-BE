@@ -9,7 +9,6 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.18.0",
-    "peer": "^1.0.0",
-    "secureprint-server": "file:../securePrint"
+    "peer": "^1.0.0"
   }
 }
